@@ -6,7 +6,7 @@ This independent experiment starts from the published epoch-1000, seed-2 flexor/
 
 On six simulation seeds held back until the end, mean reward per control step increased from **0.83444 to 0.84052**. Five of the six paired scores improved. This was one optimization run with **4 h 35 min of additional L40S time**. Continuing ARS for the same time could produce an equal or larger gain. An earlier single-seed pilot scored lower on all three of its held-out seeds.
 
-- [One-page PDF](author-note/rat-ncap-enomad.pdf) and [paired scores](results/307917/report.md)
+- [One-page PDF](summary-pdf/rat-ncap-enomad.pdf) and [paired scores](results/307917/report.md)
 - [Raw evaluations](results/307917/evaluations.json), [event log](results/307917/events.jsonl) and [saved controllers](results/307917/checkpoint)
 - [Training progress](results/307917/training-progress.png), [validation decisions](results/307917/validation.json) and [first pilot results](results/first-pilot/evaluation-report.md)
 
