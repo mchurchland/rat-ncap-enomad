@@ -1,0 +1,6 @@
+rat-ncap/
+.venv/
+__pycache__/
+.matplotlib-*/
+logs/*.out
+logs/*.err

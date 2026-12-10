@@ -1,0 +1,4 @@
+JobID|State|Elapsed|AllocTRES|ExitCode
+307917|COMPLETED|04:34:34|billing=8,cpu=8,gres/gpu:l40s=1,gres/gpu=1,mem=32G,node=1|0:0
+307917.batch|COMPLETED|04:34:34|cpu=8,gres/gpu:l40s=1,gres/gpu=1,mem=32G,node=1|0:0
+307917.extern|COMPLETED|04:34:34|billing=8,cpu=8,gres/gpu:l40s=1,gres/gpu=1,mem=32G,node=1|0:0

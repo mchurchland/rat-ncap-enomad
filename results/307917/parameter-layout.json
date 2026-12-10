@@ -1,0 +1,2306 @@
+[
+  {
+    "name": "pattern_formation.select_layer.weights.posF>F",
+    "shape": [
+      13,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.posH>H",
+    "shape": [
+      13,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.posLbt>Lbt",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.posLbt>Lbtc",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.posLbt>Le",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.posLe>Lbt",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.posLe>Le",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgF>F",
+    "shape": [
+      13,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgF>Lbt",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgF>Lbtc",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgF>Le",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgH>H",
+    "shape": [
+      13,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgH>Lbt",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgH>Lbtc",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.rgH>Le",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.speedBCs>F",
+    "shape": [
+      13,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.speedBCs>H",
+    "shape": [
+      13,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.speedBCs>Lbt",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.speedBCs>Le",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.tacF>F",
+    "shape": [
+      13,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.tacH>H",
+    "shape": [
+      13,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqF>F",
+    "shape": [
+      13,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqH>H",
+    "shape": [
+      13,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqLbt>Lbt",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqLbt>Lbtc",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqLbt>Le",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqLe>Lbt",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.trqLe>Le",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velF>F",
+    "shape": [
+      13,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velH>H",
+    "shape": [
+      13,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velLbt>Lbt",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velLbt>Lbtc",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velLbt>Le",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velLe>Lbt",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.weights.velLe>Le",
+    "shape": [
+      6,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.biases.F",
+    "shape": [
+      13
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.biases.H",
+    "shape": [
+      13
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.biases.Lbt",
+    "shape": [
+      6
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.select_layer.biases.Le",
+    "shape": [
+      6
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_ext_1_ext",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_ext_1_flx",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_ext_2_ext",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_ext_2_flx",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_ext_3_ext",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_ext_3_flx",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_flx_1_ext",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_flx_1_flx",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_flx_2_ext",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.F_flx_2_flx",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_ext_1_ext",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_ext_1_flx",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_ext_2_ext",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_ext_2_flx",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_ext_3_ext",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_ext_3_flx",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_flx_1_ext",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_flx_1_flx",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_flx_2_ext",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.H_flx_2_flx",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_1_ext",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_1_flx",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_2_ext",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_2_flx",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_3_ext",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_3_flx",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_4_ext",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_4_flx",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_5_ext",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_5_flx",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_6_ext",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Lbt_6_flx",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_1_ext",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_1_flx",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_2_ext",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_2_flx",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_3_ext",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_3_flx",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_4_ext",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_4_flx",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_5_ext",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_5_flx",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_6_ext",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.weights.Le_6_flx",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.biases.act_F",
+    "shape": [
+      8
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.biases.act_H",
+    "shape": [
+      6
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.biases.act_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "pattern_formation.synergy_layer.biases.act_Le",
+    "shape": [
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_pos_F",
+    "shape": [
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_pos_H",
+    "shape": [
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_pos_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_pos_Le",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_trq_F",
+    "shape": [
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_trq_H",
+    "shape": [
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_trq_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_trq_Le",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_vel_F",
+    "shape": [
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_vel_H",
+    "shape": [
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_vel_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/proprio_vel_Le",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/tactile_F",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.weights.body/tactile_H",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_pos_F",
+    "shape": [
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_pos_H",
+    "shape": [
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_pos_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_pos_Le",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_trq_F",
+    "shape": [
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_trq_H",
+    "shape": [
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_trq_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_trq_Le",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_vel_F",
+    "shape": [
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_vel_H",
+    "shape": [
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_vel_Lbt",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/proprio_vel_Le",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/tactile_F",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.sensor_layer.biases.body/tactile_H",
+    "shape": [
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.posextF>F",
+    "shape": [
+      1,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.posextH>H",
+    "shape": [
+      1,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.posflxF>F",
+    "shape": [
+      1,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.posflxH>H",
+    "shape": [
+      1,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.tacextF>F",
+    "shape": [
+      1,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.tacextH>H",
+    "shape": [
+      1,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.tacflxF>F",
+    "shape": [
+      1,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.tacflxH>H",
+    "shape": [
+      1,
+      2
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.trqextF>F",
+    "shape": [
+      1,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.trqextH>H",
+    "shape": [
+      1,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.trqflxF>F",
+    "shape": [
+      1,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.trqflxH>H",
+    "shape": [
+      1,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.velextF>F",
+    "shape": [
+      1,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.velextH>H",
+    "shape": [
+      1,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.velflxF>F",
+    "shape": [
+      1,
+      16
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.weights.velflxH>H",
+    "shape": [
+      1,
+      12
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.biases.ext_F",
+    "shape": [
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.biases.ext_H",
+    "shape": [
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.biases.flx_F",
+    "shape": [
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "afferent_feedback.reset_layer.biases.flx_H",
+    "shape": [
+      1
+    ],
+    "trainable": true
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_flx",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_ext",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_v0d",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_v3f",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_v3e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_v0v",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_in2",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.bias_v3a",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.osc_extflx_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.osc_flxext_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.cross_flxflx_i_L",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.cross_extflx_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.cross_flxflx_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.cross_extext_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.cross_flxflx_i_R",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.sided_extflx_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.sided_flxflx_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.sidea_extflx_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.diagd_flxflx_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.diagd_flxflx_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.diagd_in2v0d_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.diaga_flxflx_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.diaga_v3ain2_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.aff_flx",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.aff_ext",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.freq_flx_e_F",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.freq_flx_e_H",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.freq_ext_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.freq_cross_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.freq_diaga_e",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.sync_cross_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.sync_diagdi_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "sim.rhythm_generation.params.sync_diagde_i",
+    "shape": [],
+    "trainable": false
+  },
+  {
+    "name": "brainstem_command.head.action_layer.0.weight",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "brainstem_command.head.action_layer.0.bias",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.0",
+    "shape": [
+      13,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.1",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.2",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.3",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.4",
+    "shape": [
+      13,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.5",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.6",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.7",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.8",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.9",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.10",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.11",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.12",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.13",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.14",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.15",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.16",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.17",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.18",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.19",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.20",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.21",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.22",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.23",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.24",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.25",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.26",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.27",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.28",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.29",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.30",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.31",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.32",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.33",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.34",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.35",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.36",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.37",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.38",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.39",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.40",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.41",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.42",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.43",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.44",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.45",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.46",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.47",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.48",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.49",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.50",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.51",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.52",
+    "shape": [
+      16
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.53",
+    "shape": [
+      12
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.54",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.55",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.56",
+    "shape": [
+      16
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.57",
+    "shape": [
+      12
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.58",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.59",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.60",
+    "shape": [
+      16
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.61",
+    "shape": [
+      12
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.62",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.63",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.64",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.65",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.66",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.67",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.68",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.mins.69",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.0",
+    "shape": [
+      13,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.1",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.2",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.3",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.4",
+    "shape": [
+      13,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.5",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.6",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.7",
+    "shape": [
+      6,
+      4
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.8",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.9",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.10",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.11",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.12",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.13",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.14",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.15",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.16",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.17",
+    "shape": [
+      8,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.18",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.19",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.20",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.21",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.22",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.23",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.24",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.25",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.26",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.27",
+    "shape": [
+      6,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.28",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.29",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.30",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.31",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.32",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.33",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.34",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.35",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.36",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.37",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.38",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.39",
+    "shape": [
+      2,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.40",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.41",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.42",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.43",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.44",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.45",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.46",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.47",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.48",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.49",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.50",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.51",
+    "shape": [
+      1,
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.52",
+    "shape": [
+      16
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.53",
+    "shape": [
+      12
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.54",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.55",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.56",
+    "shape": [
+      16
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.57",
+    "shape": [
+      12
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.58",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.59",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.60",
+    "shape": [
+      16
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.61",
+    "shape": [
+      12
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.62",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.63",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.64",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.65",
+    "shape": [
+      2
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.66",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.67",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.68",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  },
+  {
+    "name": "constrainer.maxes.69",
+    "shape": [
+      1
+    ],
+    "trainable": false
+  }
+]

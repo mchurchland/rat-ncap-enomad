@@ -1,0 +1,52 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,xcolor}
+\usepackage[margin=0.86in]{geometry}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{193D46}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Fine-tuning a Rat NCAP checkpoint with ENOMAD},pdfauthor={Miles Churchland}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\sectionline}[1]{\par\vspace{3pt}{\large\bfseries\color{ink}#1}\par\nobreak}
+\begin{document}
+{\LARGE\bfseries Fine-tuning a Rat NCAP checkpoint with ENOMAD\par}
+{\small Miles Churchland \quad $\cdot$ \quad 9 December 2026}
+
+Can a short derivative-free search improve an already trained locomotion controller? I started from the published Rat NCAP seed-2 flexor/extensor checkpoint at epoch 1000. After fine-tuning, mean reward rose from \textbf{0.83444 to 0.84052} on six fresh simulation seeds. Five of the six improved. This gives a concrete reason to test ENOMAD alongside continued augmented random search (ARS).
+
+\sectionline{Search and checkpoint selection}
+I kept the architecture, parameter constraints, reward, MJX/Warp environment and six target speeds ($0$ to $1$ m/s in steps of $0.2$). ENOMAD combined an evolutionary population of eight with local mesh adaptive direct search (MADS) using PyNomad. Each local search varied 49 randomly chosen parameters, with a budget of 12 objective evaluations. NOMAD ran on the CPU and candidate rollouts ran in batches of up to four on one NVIDIA L40S.
+
+The training score averaged 100-step rollouts over three seeds (101--103). After each generation, I evaluated its best training candidate for 200 steps on six validation seeds (201--203 and 301--303). A candidate replaced the incumbent if its validation gain exceeded $0.002$. Generation 3 passed that threshold, and its controller remained selected through nine completed generations.
+
+\sectionline{Paired evaluation on fresh seeds}
+After selection ended, I evaluated both controllers on the same six fresh seeds. Each score is mean reward per control step across the six target speeds over a 200-step horizon.
+
+\begin{center}
+\small
+\begin{tabular*}{0.83\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Seed & Epoch 1000 & After ENOMAD & Paired change \\
+\midrule
+401 & 0.85801 & 0.85968 & $+0.00167$ \\
+402 & 0.82752 & 0.83787 & $+0.01035$ \\
+403 & 0.81235 & 0.82085 & $+0.00850$ \\
+404 & 0.83920 & 0.84792 & $+0.00872$ \\
+405 & 0.82099 & 0.83139 & $+0.01040$ \\
+406 & 0.84855 & 0.84539 & $-0.00315$ \\
+\midrule
+\textbf{Mean} & \textbf{0.83444} & \textbf{0.84052} & $\mathbf{+0.00608}$ \\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The relative gain of $0.73\%$ met the pilot criterion set before the run (mean gain above $0.005$ and at least four improved seeds). These six pairs evaluate one fine-tuned controller. An earlier search trained on one seed and scored lower on all three of its held-out seeds (mean change $-0.01832$). That result motivated the revised selection procedure.
+
+\sectionline{Could extra training time explain the gain?}
+Yes. The revised run took 4 h 35 min, including compilation and evaluation. The paper reports roughly 36 h for 4000 ARS epochs on an L40S. At that average rate, our allocation corresponds to about 500 additional ARS epochs. How much ARS would gain from epoch 1000 in that time remains unmeasured. I would compare both methods from several published checkpoints under equal GPU time, using the same fresh seeds for each pair.
+
+\vfill
+{\footnotesize Bhattasali et al., \href{https://arxiv.org/html/2611.23364v1}{\textit{Neural Circuit Architectural Priors for Rat Locomotion}}, Appendix D (2026).
+\href{https://github.com/rat-ncap/rat-ncap/tree/4a561eecdb710f8d3ae030f031150e094badb1fe/checkpoints/1_4_flxext/seed2}{Rat NCAP checkpoint}.}
+\end{document}

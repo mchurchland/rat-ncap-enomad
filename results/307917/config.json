@@ -1,0 +1,48 @@
+{
+  "checkpoint": "checkpoints/1_4_flxext/seed2",
+  "epoch": 1000,
+  "seed": 20261211,
+  "optimization_seed": 101,
+  "evaluation_seeds": [
+    201,
+    202,
+    203
+  ],
+  "heldout_seeds": [
+    301,
+    302,
+    303
+  ],
+  "batch_size": 4,
+  "population_size": 8,
+  "subset_size": 49,
+  "local_half_width": 0.1,
+  "max_bb_eval": 12,
+  "mutation_coords": 2,
+  "training_cutoff_seconds": 16200,
+  "finalization_cutoff_seconds": 17400,
+  "gpu_agreement_atol": 0.002,
+  "training_seeds": [
+    101,
+    102,
+    103
+  ],
+  "validation_seeds": [
+    201,
+    202,
+    203,
+    301,
+    302,
+    303
+  ],
+  "fresh_test_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405,
+    406
+  ],
+  "validation_min_gain": 0.002,
+  "practical_final_gain": 0.005
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "generation": 0,
+    "candidate": 0.8425646126270294,
+    "selected": 0.8425646126270294,
+    "accepted": true
+  },
+  {
+    "generation": 1,
+    "candidate": 0.8438312510649363,
+    "selected": 0.8425646126270294,
+    "accepted": false
+  },
+  {
+    "generation": 2,
+    "candidate": 0.8438275555769602,
+    "selected": 0.8425646126270294,
+    "accepted": false
+  },
+  {
+    "generation": 3,
+    "candidate": 0.8451375166575114,
+    "selected": 0.8451375166575114,
+    "accepted": true
+  },
+  {
+    "generation": 4,
+    "candidate": 0.8445236484209696,
+    "selected": 0.8451375166575114,
+    "accepted": false
+  },
+  {
+    "generation": 5,
+    "candidate": 0.8421001334985098,
+    "selected": 0.8451375166575114,
+    "accepted": false
+  },
+  {
+    "generation": 6,
+    "candidate": 0.8449209630489349,
+    "selected": 0.8451375166575114,
+    "accepted": false
+  },
+  {
+    "generation": 7,
+    "candidate": 0.8392576972643534,
+    "selected": 0.8451375166575114,
+    "accepted": false
+  },
+  {
+    "generation": 8,
+    "candidate": 0.8460776507854462,
+    "selected": 0.8451375166575114,
+    "accepted": false
+  },
+  {
+    "generation": 9,
+    "candidate": 0.8430652717749277,
+    "selected": 0.8451375166575114,
+    "accepted": false
+  }
+]

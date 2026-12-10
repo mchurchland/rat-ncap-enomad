@@ -1,0 +1,74 @@
+[
+  {
+    "group": "fixed",
+    "seed": 201,
+    "controller": "original",
+    "mean_step_return": 0.8476202487945557
+  },
+  {
+    "group": "fixed",
+    "seed": 201,
+    "controller": "enomad_best",
+    "mean_step_return": 0.8412458300590515
+  },
+  {
+    "group": "fixed",
+    "seed": 202,
+    "controller": "original",
+    "mean_step_return": 0.8287386894226074
+  },
+  {
+    "group": "fixed",
+    "seed": 202,
+    "controller": "enomad_best",
+    "mean_step_return": 0.8596526980400085
+  },
+  {
+    "group": "fixed",
+    "seed": 203,
+    "controller": "original",
+    "mean_step_return": 0.8462138175964355
+  },
+  {
+    "group": "fixed",
+    "seed": 203,
+    "controller": "enomad_best",
+    "mean_step_return": 0.8384982943534851
+  },
+  {
+    "group": "heldout",
+    "seed": 301,
+    "controller": "original",
+    "mean_step_return": 0.8567905426025391
+  },
+  {
+    "group": "heldout",
+    "seed": 301,
+    "controller": "enomad_best",
+    "mean_step_return": 0.8325139880180359
+  },
+  {
+    "group": "heldout",
+    "seed": 302,
+    "controller": "original",
+    "mean_step_return": 0.8446190357208252
+  },
+  {
+    "group": "heldout",
+    "seed": 302,
+    "controller": "enomad_best",
+    "mean_step_return": 0.8239445686340332
+  },
+  {
+    "group": "heldout",
+    "seed": 303,
+    "controller": "original",
+    "mean_step_return": 0.8338865041732788
+  },
+  {
+    "group": "heldout",
+    "seed": 303,
+    "controller": "enomad_best",
+    "mean_step_return": 0.8238919973373413
+  }
+]
